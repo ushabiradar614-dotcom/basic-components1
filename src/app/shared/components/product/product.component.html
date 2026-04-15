@@ -1,0 +1,50 @@
+
+ <div [innerHtml]="demoHtml"></div> 
+ <p class="test">
+    this is product <strong>{{product_name}}</strong>
+    with id <strong>{{product_id}}</strong>
+</p>
+<!-- 
+<div class="form-group"> 
+    <input
+    (keyup)="onSearch($event)"
+     required
+     type="text" class="form-control">
+</div>
+
+<button
+[disabled]= "!isFormValid"
+class="btn btn-primary">
+Add Product
+</button> -->
+<br>
+<div class="form-group">
+    <input
+    #product
+    type="text" class="form-control">
+</div>
+<!-- 
+<button
+(click)="onSearch(product)"
+ class="btn btn-primary">
+Search Product
+</button> -->
+
+<button
+(click)="onSearch()"
+ class="btn btn-primary my-3">
+Search Product
+</button>
+
+<p 
+ *ngIf="searchValue"
+[innerHTML]="searchValue"
+class=" alert alert-warning">
+
+</p>
+
+<!-- <img class="img-fluid" [src] = "imgSrc" alt="">   -->
+
+<img class="img-fluid mt-3" [src] = "imgSrc" alt="">  
+
+
